@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>DockerForge</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header>
+      <h1>DockerForge</h1>
+      <p>AI-powered Dockerfile generator for GitHub repositories.</p>
+    </header>
+
+    <main>
+      <section class="controls">
+        <label for="github-url">GitHub repository URL</label>
+        <input id="github-url" type="url" placeholder="https://github.com/owner/repo" />
+        <button id="generate-btn">Generate Dockerfile</button>
+      </section>
+
+      <section class="status-row">
+        <div class="status-pill">Status: <span id="status">Idle</span></div>
+        <div id="attemptText" class="attempt-text"></div>
+      </section>
+
+      <section class="terminal-panel">
+        <div class="terminal-header">Live log</div>
+        <div id="log-output" class="terminal-output"></div>
+      </section>
+
+      <section id="dockerfile-output" class="result-panel hidden">
+        <div class="result-header">
+          <h2>Generated Dockerfile</h2>
+          <button id="copyBtn">Copy to Clipboard</button>
+        </div>
+        <pre><code id="dockerfileCode"></code></pre>
+      </section>
+    </main>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+anthropic
+gitpython
+python-dotenv
+requests

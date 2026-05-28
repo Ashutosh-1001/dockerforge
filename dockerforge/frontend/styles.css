@@ -1,0 +1,142 @@
+:root {
+  color-scheme: dark;
+  background: #0d1117;
+  color: #c9d1d9;
+  font-family: Inter, ui-sans-serif, system-ui, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+}
+
+.app-shell {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+header {
+  margin-bottom: 24px;
+}
+
+h1 {
+  margin: 0;
+  font-size: clamp(2rem, 2.8vw, 3rem);
+}
+
+p {
+  margin: 8px 0 0;
+  color: #8b949e;
+}
+
+.controls {
+  display: grid;
+  gap: 12px;
+  margin-bottom: 18px;
+}
+
+.controls input,
+.controls button {
+  padding: 14px 16px;
+  border-radius: 12px;
+  border: 1px solid #30363d;
+  background: #161b22;
+  color: #c9d1d9;
+}
+
+.controls input {
+  width: 100%;
+}
+
+.controls button {
+  cursor: pointer;
+  font-weight: 600;
+  transition: background 0.2s, transform 0.2s;
+}
+
+.controls button:hover {
+  background: #21262d;
+  transform: translateY(-1px);
+}
+
+.status-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 16px;
+}
+
+.status-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 10px 14px;
+  border-radius: 999px;
+  background: #161b22;
+  border: 1px solid #30363d;
+}
+
+.status-pill span {
+  font-weight: 700;
+}
+
+.attempt-text {
+  color: #8b949e;
+  align-self: center;
+}
+
+.terminal-panel,
+.result-panel {
+  background: #010409;
+  border: 1px solid #30363d;
+  border-radius: 16px;
+  padding: 18px;
+}
+
+.terminal-header,
+.result-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 14px;
+  color: #8b949e;
+}
+
+.terminal-output {
+  min-height: 260px;
+  max-height: 420px;
+  overflow-y: auto;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  font-size: 0.95rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+}
+
+.result-panel.hidden {
+  display: none;
+}
+
+pre {
+  margin: 0;
+  overflow-x: auto;
+}
+
+code {
+  color: #adbac7;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+}
+
+#copyBtn {
+  border: 1px solid #30363d;
+  background: #161b22;
+}
+
+#copyBtn:hover {
+  background: #21262d;
+}
